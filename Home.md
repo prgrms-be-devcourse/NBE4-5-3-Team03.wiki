@@ -20,4 +20,4 @@
 | 김진명 | 박주원 | 이하은 | 전기범 |
 |--------|--------|--------|--------|--------|
 | <img src="https://avatars.githubusercontent.com/u/91389299?v=4" alt="김진명" width="150"> | <img src="https://avatars.githubusercontent.com/u/74612242?v=4" alt="박주원" width="150"> | <img src="https://avatars.githubusercontent.com/u/84301295?v=4" alt="이하은" width="150"> | <img src="https://avatars.githubusercontent.com/u/37178265?v=4" alt="전기범" width="150"> |
-| [jin214930](https://github.com/jin214930) | [Hyung-Junn](https://github.com/Hyung-Junn) | [SalinatedCoffee](https://github.com/SalinatedCoffee) | [haeun9988](https://github.com/haeun9988) | [JunKiBeom](https://github.com/JunKiBeom) |
+| [jin214930](https://github.com/jin214930) | [SalinatedCoffee](https://github.com/SalinatedCoffee) | [haeun9988](https://github.com/haeun9988) | [JunKiBeom](https://github.com/JunKiBeom) |
